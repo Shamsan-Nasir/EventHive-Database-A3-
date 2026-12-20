@@ -106,7 +106,6 @@ WHERE removes cancelled bookings before grouping. GROUP BY uses the event ID and
 | 107 | Photo Walk | 3 | 5 | 3000.00 |
 | 104 | SQL Bootcamp | 4 | 6 | 1950.00 |
 
-The detailed sample comparison is available in [docs/sample-results.md](docs/sample-results.md).
 
 ## Run the reports locally (optional)
 
@@ -132,14 +131,9 @@ Add your own PostgreSQL connection options if required.
 
 ## Viva video
 
-**Public video link:** REPLACE_WITH_PUBLIC_VIVA_URL
+**Public video link:** https://drive.google.com/drive/folders/1Ndcqf1ZLGJKLxOysA8p3hO99_o99sKvM
 
 ## Conclusion
 
 This design separates user accounts, event information and booking records so that repeated bookings, cancellations and changes in ticket price can be represented correctly. The four reports demonstrate joins, subqueries, filtering, grouping and aggregation while preserving booking history.
 
-## Assignment references
-
-- [B8A3 requirements](https://github.com/Apollo-Level2-Web-Dev/B8A3)
-- [Official sample data and expected results](https://github.com/Apollo-Level2-Web-Dev/B8A3/blob/main/QUERY.md)
-- [Submission guide](https://github.com/Apollo-Level2-Web-Dev/B8A3/blob/main/SUBMISSION-GUIDE.md)
