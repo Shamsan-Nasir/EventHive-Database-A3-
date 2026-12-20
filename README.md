@@ -60,9 +60,9 @@ All attributes shown above are NOT NULL (a primary key implies NOT NULL).
 
 ## Entity relationship diagram
 
-![EventHive ERD](docs/erd.png)
+<!-- ![EventHive ERD](docs/erd.png) -->
 
-**Public DrawSQL diagram:** REPLACE_WITH_PUBLIC_DRAWSQL_URL
+**Public DrawSQL diagram:** (https://drawsql.app/teams/shamsan-nasir/diagrams/eventhive)
 
 ### Table relationships
 
